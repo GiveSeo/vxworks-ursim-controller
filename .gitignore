@@ -1,0 +1,6 @@
+# VxWorks build output (VSB/VIP directories are generated locally)
+build/
+*.o
+*.out
+vxWorks*
+!vxWorks*.md
